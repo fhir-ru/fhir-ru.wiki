@@ -1,2 +1,2 @@
-Discharge Summary - выписной эпикриз? (эпикризы бывают еще этапные, переводные)
-Summary Statement - итоговое заключение
+|Discharge Summary| - выписной эпикриз? (эпикризы бывают еще этапные, переводные)| fhir-svn\source.ru\condition\condition-spreadsheet.xml|
+Summary Statement - итоговое заключение fhir-svn\source.ru\condition\condition-spreadsheet.xml
