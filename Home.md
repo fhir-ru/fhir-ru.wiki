@@ -1,3 +1,5 @@
+code systems - кодовые системы или системы кодовых обозначений?
+
 **Discharge Summary** - выписной эпикриз? (эпикризы бывают еще этапные, переводные) fhir-svn\source.ru\condition\condition-spreadsheet.xml clinical.html
 
 **order** - ордер или заказ? clinical.html
