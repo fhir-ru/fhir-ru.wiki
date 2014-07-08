@@ -5,3 +5,5 @@ code systems - кодовые системы или системы кодовы�
 **order** - ордер или заказ? clinical.html
 
 **Summary Statement** - итоговое заключение fhir-svn\source.ru\condition\condition-spreadsheet.xml clinical.html
+
+Value Sets - наборы значений?
