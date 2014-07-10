@@ -1,6 +1,6 @@
 **AdverseReaction** - нежелательная побочная реакция
 
-**code systems** - кодовые системы или системы кодовых обозначений?
+**code systems** - кодовые системы
 
 **Condition** - клиническое состояние (clinical condition)
 
@@ -8,14 +8,14 @@
 
 **FamilyHistory** - семейный анамнез
 
-**Note** - замечание или примечание?
+**Note** - примечание
 
-**order** - ордер или заказ? clinical.html
+**order** - заказ
 
 **problem** - проблема со здоровьем / проблема, связанная со здоровьем
 
 **Summary Statement** - итоговое заключение fhir-svn\source.ru\condition\condition-spreadsheet.xml clinical.html
 
-**Value Sets** - наборы значений?
+**Value Sets** - наборы значений (Value Sets)
 
-
+**vocabulary** - справочник
