@@ -11,6 +11,8 @@ _Resources that provide core clinical record keeping - focused on the content of
 
 **FamilyHistory** - семейный анамнез
 
+**Medication Administration** - введение лекарственных средств
+
 **Note** - примечание
 
 **order** - заказ
