@@ -39,3 +39,5 @@ _Resources that provide core clinical record keeping - focused on the content of
 (https://fhir-ru.github.io/clinical.html, medicationadministration\medicationadministration-spreadsheet.xml)
 
 **Narrative** - Человекочитаемое описание
+
+**Use Case** - Сценарий использования, вариант использования, прецедент или же пользовательский сценарий
