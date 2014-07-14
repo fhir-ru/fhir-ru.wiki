@@ -41,3 +41,4 @@ _Resources that provide core clinical record keeping - focused on the content of
 **Narrative** - Человекочитаемое описание
 
 **Use Case** - Сценарий использования, вариант использования, прецедент или же пользовательский сценарий
+use case - клинический сценарий?
