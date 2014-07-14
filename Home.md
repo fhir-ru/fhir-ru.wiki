@@ -24,3 +24,8 @@ _Resources that provide core clinical record keeping - focused on the content of
 **Value Sets** - наборы значений (Value Sets)
 
 **vocabulary** - справочник
+
+
+На обсуждение:
+**authorizing prescription** - предписание (лекарственного средства) ?
+(_fhir-svn\source.ru\medicationadministration\medicationadministration-spreadsheet.xml_)
