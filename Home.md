@@ -1,5 +1,7 @@
 **AdverseReaction** - нежелательная побочная реакция
 
+**Clinical Observation** - клиническое наблюдение
+
 **code systems** - кодовые системы
 
 **Condition** - клиническое состояние (clinical condition)
