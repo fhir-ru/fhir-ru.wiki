@@ -15,7 +15,7 @@ _Resources that provide core clinical record keeping - focused on the content of
 
 **order** - заказ
 
-**problem** - проблема со здоровьем / проблема, связанная со здоровьем
+**problem** - проблема со здоровьем / проблема, связанная со здоровьем (МКБ - международная классификация болезней и проблем связанных со здоровьем)
 
 **Summary Statement** - итоговое заключение fhir-svn\source.ru\condition\condition-spreadsheet.xml clinical.html
 
