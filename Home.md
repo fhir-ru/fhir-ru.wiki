@@ -13,6 +13,8 @@ _Resources that provide core clinical record keeping - focused on the content of
 
 **Medication Administration** - введение лекарственных средств
 
+**Medication Dispense** - выдача лекарственного средства (конкретному пациенту)
+
 **Note** - примечание
 
 **order** - заказ
