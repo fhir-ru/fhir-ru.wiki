@@ -26,6 +26,6 @@ _Resources that provide core clinical record keeping - focused on the content of
 **vocabulary** - справочник
 
 
-На обсуждение:
+### На обсуждение:
 **authorizing prescription** - предписание (лекарственного средства) ?
 (https://fhir-ru.github.io/clinical.html, medicationadministration\medicationadministration-spreadsheet.xml)
