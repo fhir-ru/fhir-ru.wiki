@@ -28,4 +28,4 @@ _Resources that provide core clinical record keeping - focused on the content of
 
 На обсуждение:
 **authorizing prescription** - предписание (лекарственного средства) ?
-(_fhir-svn\source.ru\medicationadministration\medicationadministration-spreadsheet.xml_)
+(https://fhir-ru.github.io/clinical.html, medicationadministration\medicationadministration-spreadsheet.xml)
