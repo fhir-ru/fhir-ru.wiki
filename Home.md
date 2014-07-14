@@ -9,6 +9,8 @@
 **Clinical encounter** - (любое) взаимодействие поставщика медицинских услуг и пациента (в медицинских целях)
 _Resources that provide core clinical record keeping - focused on the content of the provider/patient encounter. - Ресурсы, которые обеспечивают ведение основного клинического учета и сосредоточены на непосредственном взаимодействии поставщика медицинских услуг и пациента_ (https://fhir-ru.github.io/clinical.html)
 
+**Diagnostic Report** - отчет о диагностическом обследовании
+
 **Discharge Summary** - выписной эпикриз? (эпикризы бывают еще этапные, переводные) fhir-svn\source.ru\condition\condition-spreadsheet.xml clinical.html
 
 **FamilyHistory** - семейный анамнез
