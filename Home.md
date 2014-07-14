@@ -15,6 +15,8 @@ _Resources that provide core clinical record keeping - focused on the content of
 
 **FamilyHistory** - семейный анамнез
 
+human-readable - "человекочитаемый"
+
 **Medication Administration** - введение лекарственных средств
 
 **Medication Dispense** - выдача лекарственного средства (конкретному пациенту)
