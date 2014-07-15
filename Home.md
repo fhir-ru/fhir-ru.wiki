@@ -102,7 +102,8 @@ use case - клинический сценарий?
 
 ### Медицинские термины (нужно согласование с мед. специалистом):
 
-**Care Plan* - план ухода.
+**Care Plan* - план мероприятий по уходу 
+(http://sestrinskoe-delo.ru/etapi-sestrinskogo-protsessa/tretiy-etap-sestrinskogo-protsessa)
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 **Medical (Clinical) Condition** - клиническое заболевание (http://universal_en_ru.academic.ru/702446/clinical_condition). _В соответствии с Free Medical Dictionary (http://medical-dictionary.thefreedictionary.com/medical+condition), Medical (Clinical) Condition - это заболевание, недомогание или травма, а также физиологическое, умственное или психологическое **заболевание (condition)** или расстройство (A disease, illness or injury; any physiologic, mental or psychological condition or disorder). 
