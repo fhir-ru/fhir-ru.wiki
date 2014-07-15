@@ -1,20 +1,17 @@
 **AdverseReaction** - нежелательная побочная реакция
 
-**Alias **- альтернативное имя
+**Alias**- альтернативное имя
 
 (resource) **bundle** - комплект ресурсов
 
 **Child elements** - элементы-потомки
-_Every element in a resource may have extension child elements to represent additional information that is not part of the basic definition of the resource._
-_Все элементы ресурса могут иметь элементы-потомки, являющиеся его расширением (extension), для представления дополнительной информации, которая не входит в базовое определение ресурса (basic definition of the resource)._
+_Every element in a resource may have extension child elements to represent additional information that is not part of the basic definition of the resource. - Каждый элемент ресурса может иметь несколько элементов(-потомков) <extesion> для представления дополнительной информации, не входящей в базовое определение ресурса (basic definition of the resource)._
 
 **Clinical Observation** - клиническое наблюдение
 
 **code systems** - кодовые системы
 
 **compartment** - логический модуль
-
-**Condition** - клиническое состояние (clinical condition)
 
 **conformance** - соответствие
 
@@ -36,6 +33,8 @@ _The value[x] element has the [x] replaced with the title-cased name of one of t
 
 **Extension** - расширение, элемент <extension>
 
+**Extensibility** - расширяемость (возможность расширения). _Extensibility is a fundamental part of the design of this specification. - (смысловой перевод) Возможность использования расширений - одна из основных особенностей стандарта FHIR._
+
 **FamilyHistory** - семейный анамнез
 
 **formal definition** - формальное описание
@@ -54,6 +53,8 @@ _* Данная спецификация информационного обме
 
 **List of Resources** - перечень ресурсов
 
+**Mandatory (atribute)** - Обязательный (атрибут). _The **url** is a mandatory attribute / property. - **url** - это обязательный атрибут / свойство_
+
 **Medical device** - медицинские изделия (ГОСТ Р ИСО 14971-2006)
 
 **Medication Administration** - введение лекарственных средств
@@ -64,6 +65,8 @@ _* Данная спецификация информационного обме
 
 **Narrative** - описательная часть ресурса, описание
 
+**Negation** - отрицание (логическая функция) - 
+
 **Note** - примечание
 
 **order** - заказ
@@ -71,6 +74,8 @@ _* Данная спецификация информационного обме
 **Outstanding issues** - неразрешенные вопросы
 
 **problem** - проблема со здоровьем / проблема, связанная со здоровьем (МКБ - международная классификация болезней и проблем связанных со здоровьем)
+
+**Qualifier** - уточняющий элемент. _Typically, this means information that qualifies or negates the primary meaning of the element that contains it. - Обычно, это означает, что элемент "extension" выполняет логическую функцию отрицания (negation) или уточняет (qualifier) значение родительского элемента._
 
 **seamles information exchahge** - беспрепятственный обмен информацией
 
@@ -96,3 +101,5 @@ use case - клинический сценарий?
 
 ### Медицинские термины (нужно согласование с мед. специалистом):
 Care Plan - План ухода
+
+**Medical (Clinical) Condition** - клиническое заболевание (http://universal_en_ru.academic.ru/702446/clinical_condition). _В соответствии с Free Medical Dictionary (http://medical-dictionary.thefreedictionary.com/medical+condition), Medical (Clinical) Condition - это заболевание, недомогание или травма, а также физиологическое, умственное или психологическое **заболевание (condition)** или расстройство (A disease, illness or injury; any physiologic, mental or psychological condition or disorder)_
