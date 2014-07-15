@@ -102,7 +102,7 @@ use case - клинический сценарий?
 
 ### Медицинские термины (нужно согласование с мед. специалистом):
 
-**Care Plan** - план мероприятий по уходу 
+**Care Plan** - план ухода (за пациентом) 
 (http://sestrinskoe-delo.ru/etapi-sestrinskogo-protsessa/tretiy-etap-sestrinskogo-protsessa)
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
