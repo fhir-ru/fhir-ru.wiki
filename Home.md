@@ -100,6 +100,13 @@ _* Данная спецификация информационного обме
 use case - клинический сценарий?
 
 ### Медицинские термины (нужно согласование с мед. специалистом):
-Care Plan - План ухода
 
-**Medical (Clinical) Condition** - клиническое заболевание (http://universal_en_ru.academic.ru/702446/clinical_condition). _В соответствии с Free Medical Dictionary (http://medical-dictionary.thefreedictionary.com/medical+condition), Medical (Clinical) Condition - это заболевание, недомогание или травма, а также физиологическое, умственное или психологическое **заболевание (condition)** или расстройство (A disease, illness or injury; any physiologic, mental or psychological condition or disorder)_
+**Care Plan* - план ухода.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+**Medical (Clinical) Condition** - клиническое заболевание (http://universal_en_ru.academic.ru/702446/clinical_condition). _В соответствии с Free Medical Dictionary (http://medical-dictionary.thefreedictionary.com/medical+condition), Medical (Clinical) Condition - это заболевание, недомогание или травма, а также физиологическое, умственное или психологическое **заболевание (condition)** или расстройство (A disease, illness or injury; any physiologic, mental or psychological condition or disorder). 
+McGraw-Hill Concise Dictionary of Modern Medicine  дает следующее определение - _A disease, illness, or injury (Medical practice) Any condition–eg, physiologic, mental, or psychologic conditions or disorders–eg, orthopedic, visual, speech, or hearing impairments, cerebral palsy, epilepsy, muscular dystrophy, multiple sclerosis, CA, CAD, DM, mental retardation, emotional or mental illness, specific learning disabilities, HIV disease, TB, drug addiction, alcoholism_
+Вопрос команде знатоков: **Можем ли мы говорить о том, что "condition" - это во всех случаях "заболевание"?** 
+McGraw-Hill Concise Dictionary of Modern Medicine  дает следующее определение - _A disease, illness, or injury (Medical practice) Any condition–eg, physiologic, mental, or psychologic conditions or disorders–eg, orthopedic, visual, speech, or hearing impairments, cerebral palsy, epilepsy, muscular dystrophy, multiple sclerosis, CA, CAD, DM, mental retardation, emotional or mental illness, specific learning disabilities, HIV disease, TB, drug addiction, alcoholism_
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
