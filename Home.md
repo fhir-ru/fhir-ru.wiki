@@ -39,6 +39,8 @@ _The value[x] element has the [x] replaced with the title-cased name of one of t
 
 **formal definition** - формальное описание
 
+** Framework** - методология (framework standard - стандартизированная методология). <br>_FHIR is a framework standard that defines a common way to solve healthcare problems and provides a set of resources that can be used in many different ways. - FHIR представляет собой стандартизованную методологию, определяющую единый способ решения проблем в здравоохранении c помощью набора ресурсов, используемых различными способами._ 
+
 **Glossy** - буклет
 
 **human-readable** - человекочитаемый
