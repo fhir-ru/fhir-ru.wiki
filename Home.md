@@ -114,4 +114,8 @@ McGraw-Hill Concise Dictionary of Modern Medicine  дает следующее �
 <br>Вопрос команде знатоков: **Можем ли мы говорить о том, что "condition" - это во всех случаях "заболевание"?** 
 <br>McGraw-Hill Concise Dictionary of Modern Medicine  дает следующее определение - _A disease, illness, or injury (Medical practice) Any condition–eg, physiologic, mental, or psychologic conditions or disorders–eg, orthopedic, visual, speech, or hearing impairments, cerebral palsy, epilepsy, muscular dystrophy, multiple sclerosis, CA, CAD, DM, mental retardation, emotional or mental illness, specific learning disabilities, HIV disease, TB, drug addiction, alcoholism_
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+**Practitioner** - 1) определение Merriam-Webster Medical Dictionary: _"one who practices a profession and especially medicine" - человек, практикующий в определенной профессии, в частности в медицине_ <br>
+2) определение businessdictionary.com: _Individual accredited, licensed, and/or registered as a health professional upon meeting the specified requirements. - Лицо, аккредитованное, лицензированное и / или имеющее регистрацию специалиста в области здравоохранения при соответствии установленным критериям_
+_****МОЖНО ЛИ ПЕРЕВОДИТЬ "PRACTITIONER" КАК "ВРАЧ"?****_
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
