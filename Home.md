@@ -9,6 +9,8 @@ _Every element in a resource may have extension child elements to represent addi
 
 **Clinical Observation** - клиническое наблюдение
 
+**Clinical Notes** - медицинские записи ????
+
 **code systems** - кодовые системы
 
 **compartment** - логический модуль
