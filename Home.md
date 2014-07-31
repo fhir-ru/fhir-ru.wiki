@@ -39,7 +39,7 @@ _The value[x] element has the [x] replaced with the title-cased name of one of t
 
 **FamilyHistory** - семейный анамнез
 
-**formal definition** - формальное описание
+**formal definition** - формальное описание, Формализованное описание
 
 **Formal Definitions** - Формальные определения
 
