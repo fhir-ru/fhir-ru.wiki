@@ -15,6 +15,8 @@ _Every element in a resource may have extension child elements to represent addi
 
 **compartment** - логический модуль
 
+**Concept** (CodableConcept) - концепт, кодируемый концепт
+
 **conformance** - соответствие
 
 **Clinical encounter** - (любое) взаимодействие поставщика медицинских услуг и пациента (в медицинских целях)
