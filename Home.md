@@ -41,6 +41,8 @@ _The value[x] element has the [x] replaced with the title-cased name of one of t
 
 **FamilyHistory** - семейный анамнез
 
+**FHIR Management Group** - Координационная группа проекта FHIR (FGM)
+
 **formal definition** - формальное описание, Формализованное описание
 
 **Formal Definitions** - Формальные определения
