@@ -35,6 +35,10 @@ _The value[x] element has the [x] replaced with the title-cased name of one of t
 
 **Domain** - предметная область (напр., в здравоохранении), домен
 
+**EHR** - Electronic Health Record - электронная персональная медицинская запись (ЭПМЗ)
+_ГОСТ Р 52636-2006 ЭЛЕКТРОННАЯ ИСТОРИЯ БОЛЕЗНИ_
+_http://www.resortsoft.ru/publications/gost52636.html_
+
 **Extension** - расширение, элемент <extension>
 
 **Extensibility** - расширяемость (возможность расширения). _Extensibility is a fundamental part of the design of this specification. - (смысловой перевод) Возможность использования расширений - одна из основных особенностей стандарта FHIR._
